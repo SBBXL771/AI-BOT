@@ -71,7 +71,7 @@ export class BotService {
       } else if (isImage) {
         if (!prompt)
           return ctx.reply(
-            'Iltimos, rasm yaratish uchun matnli so‘rov yuboring.',
+            'Iltimos, rasm yaratish uchun matnli sorov yuboring.',
           );
         console.log(prompt);
         const imageResponse: any = await openai.images.generate({
